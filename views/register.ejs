@@ -1,0 +1,44 @@
+<form class="form-signin" action="/users/register" method="POST">
+  <h1 class="h3 mb-3 font-weight-normal">User Registration</h1>
+  <%- include('./includes/validationErrors.ejs') %>
+  <label for="inputFullname" class="sr-only">Full Mame</label>
+  <input
+    id="inputFullname"
+    name="fullname"
+    class="form-control mb-2"
+    placeholder="Full Name"
+    autofocus
+  />
+  <label for="inputEmail" class="sr-only">Email Address</label>
+  <input
+    type="email"
+    name="email"
+    id="inputEmail"
+    class="form-control mb-2"
+    placeholder="Email Address"
+  />
+  <label for="inputPassword" class="sr-only">Password</label>
+  <input
+    type="password"
+    name="password"
+    id="inputPassword"
+    class="form-control mb-2"
+    placeholder="Password"
+  />
+  <label for="inputConfirmPassword" class="sr-only">Confirm Password</label>
+  <input
+    type="password"
+    name="confirmPassword"
+    id="inputConfirmPassword"
+    class="form-control"
+    placeholder="Confirm Password"
+  />
+  <div class="checkbox mb-2">
+    <label>
+      <p>Already have an account?<a href="/users/login"> Log in</a></p>
+    </label>
+  </div>
+  <button class="btn btn-lg btn-primary btn-block" type="submit">
+    Sign up
+  </button>
+</form>

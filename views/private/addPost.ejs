@@ -1,0 +1,82 @@
+<h3 class="mt-2 text-center">Create New Post</h3>
+<div class="w-50 mx-auto">
+  <%- include( "../includes/validationErrors.ejs") %>
+</div>
+<div class="d-flex align-items-center justify-content-center">
+  <form
+    action="/dashboard/add-post"
+    class="w-50"
+    method="POST"
+    enctype="multipart/form-data"
+  >
+    <label for="selectedThumbnail">Thumbnail Image</label>
+    <div class="input-group mb-3">
+      <input
+        type="file"
+        class="custom-file-input"
+        name="thumbnail"
+        id="selectedThumbnail"
+        aria-describedby="inputGroupFileAddon03"
+      />
+      <label id="thumbStatus" class="custom-file-label" for="inputGroupFile03"
+        >Select the desired image</label
+      >
+    </div>
+    <div class="form-group">
+      <label for="title">Post Title</label>
+      <input type="text" class="form-control w-100" name="title" id="title" />
+    </div>
+
+    <div class="form-group">
+      <label for="status">Post Status</label>
+      <select name="status" class="form-control w-100" id="status">
+        <option value="public" selected>Public</option>
+        <option value="private">Private</option>
+      </select>
+    </div>
+
+    <div class="input-group mb-3">
+      <div class="input-group-prepend">
+        <button
+          class="btn btn-sm btn-outline-secondary"
+          type="button"
+          id="imageUpload"
+        >
+          Upload Image
+        </button>
+      </div>
+      <div class="custom-file">
+        <input type="file" class="custom-file-input" id="selectedImage" />
+        <label for="selectedImage" id="imageStatus" class="custom-file-label"
+          >Select the desired image</label
+        >
+      </div>
+    </div>
+
+    <div id="progressDiv" style="display: none">
+      <div class="progress">
+        <div
+          id="progressBar"
+          class="progress-bar progress-bar-striped progress-bar-animated"
+          role="progressbar"
+          aria-valuemin="0"
+          aria-valuemax="100"
+        ></div>
+      </div>
+    </div>
+
+    <div class="w-100 bg-light text-center">
+      <p id="uploadResult" class="overflow-auto">Uploaded image address:</p>
+    </div>
+
+    <div class="form-group">
+      <h5>Main Post Text</h5>
+      <textarea name="body" class="form-control" id="body"></textarea>
+    </div>
+
+    <div class="row mb-4">
+      <input type="submit" value="Create Post" class="btn btn-success m-2" />
+      <a href="/dashboard" class="btn btn-warning m-2">Cancellation</a>
+    </div>
+  </form>
+</div>

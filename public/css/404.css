@@ -1,0 +1,14 @@
+body {
+  background-image: url("/img/404-bg.png");
+}
+.custom-btn {
+  background-color: #222;
+  color: white !important;
+}
+
+.custom-btn:hover {
+  background-color: #333;
+  color: white !important;
+
+  transition: background-color 0.3s ease-in-out;
+}
