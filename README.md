@@ -37,9 +37,10 @@ npm install
 ```
 
 3. **Environment Variables**:
+   
    Create a config/config.env file (see config.env.example) and add your credentials.
 
-4. **Start the application**:
+5. **Start the application**:
 
 ```
 npm start
